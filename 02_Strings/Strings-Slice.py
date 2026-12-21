@@ -1,3 +1,5 @@
-text ="python"
+# text ="python"
 
-print(text[::-1][:3])
+# print(text[::-1][:3])
+
+
