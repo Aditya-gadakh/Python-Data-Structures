@@ -1,0 +1,13 @@
+numbers = [1, 2, 3, 4, 2, 5, 3, 6, 1]
+
+duplicate = []
+unique = []
+
+for i in numbers:
+    if i not in unique:
+        unique.append(i)
+    else:
+        if i not in duplicate:
+            duplicate.append(i)
+
+print(duplicate)
